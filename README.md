@@ -4,7 +4,7 @@
 
 - 🛡️ **AWS Certified Solutions Architect – Associate** (SAA-C03)
 
-- 🚀 Currently architecting systems using **Golang**,**Python**, **Blockchain**, **Kubernetes**, **Vector Databases**, and **Generative AI**
+- 🚀 Currently architecting systems using **Golang**, **Python**, **Blockchain**, **Kubernetes**, **Vector Databases**, and **Generative AI**
 
 - ❤️ I love building high-performance distributed systems, containerized cloud infrastructure, and intelligent RAG workflows
 
