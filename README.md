@@ -1,6 +1,6 @@
 ### Hi, I'm Vansh
 
-- 💼 Software Engineer at [SmartFalcon](https://www.smartfalcon.io/)
+- 💼 Software Engineer
 
 - 🛡️ **AWS Certified Solutions Architect – Associate** (SAA-C03)
 
